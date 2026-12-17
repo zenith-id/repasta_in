@@ -33,7 +33,7 @@ export const accommodationData = {
   },
   pricing: [
     {
-      label: "15 KM PERTAMA (LUAR AREA)",
+      label: "13 KM PERTAMA (LUAR AREA)",
       value: "Rp 50.000",
       suffix: null,
     },
