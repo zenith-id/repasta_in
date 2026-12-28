@@ -1,9 +1,29 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { MessageCircle, MapPin, Clock, Share2, Mail } from "lucide-react";
+import { MessageCircle, MapPin, Clock, Mail } from "lucide-react";
 import Link from "next/link";
 import { fadeIn } from "@/lib/motion/animations";
+
+function InstagramIcon({ size = 16 }: { size?: number }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+    </svg>
+  );
+}
 
 interface FooterContactProps {
   contact: {
@@ -88,7 +108,7 @@ export function FooterContact({ contact }: FooterContactProps) {
           aria-label="Instagram Repastain"
           className="w-9 h-9 rounded-lg border border-slate-800 flex items-center justify-center text-slate-500 hover:text-primary hover:border-primary/40 transition-colors"
         >
-          <Share2 size={16} />
+          <InstagramIcon size={16} />
         </Link>
         <a
           href={contact.emailLink}

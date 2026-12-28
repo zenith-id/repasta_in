@@ -193,12 +193,12 @@ const jsonLdLocalBusiness = {
       closes: "15:00",
     },
   ],
-  priceRange: "Rp 50.000 – Rp 300.000",
+  priceRange: "Rp 50.000 – Rp 350.000",
   sameAs: ["https://www.instagram.com/repasta.in"],
   aggregateRating: {
     "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "500",
+    ratingValue: "5.0",
+    reviewCount: "67",
   },
   hasOfferCatalog: {
     "@type": "OfferCatalog",

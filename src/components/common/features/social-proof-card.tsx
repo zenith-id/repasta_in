@@ -57,9 +57,9 @@ export function SocialProofCard() {
 
           <div className="flex flex-wrap items-center gap-3 mt-4">
             <div className="flex -space-x-2.5">
-              {avatars.map((src, i) => (
+              {avatars.map((avatar, i) => (
                 <Image
-                  key={i} src={src} alt="avatar pelanggan"
+                  key={i} src={avatar.src} alt={`Avatar ${avatar.name}`}
                   width={38} height={38}
                   className="w-[38px] h-[38px] rounded-full ring-2 ring-card object-cover"
                   loading="lazy" decoding="async"
