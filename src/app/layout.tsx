@@ -198,7 +198,7 @@ const jsonLdLocalBusiness = {
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: "5.0",
-    reviewCount: "67",
+    reviewCount: "70",
   },
   hasOfferCatalog: {
     "@type": "OfferCatalog",

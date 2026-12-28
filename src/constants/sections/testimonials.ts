@@ -16,16 +16,16 @@ export const col3 = testimonials.slice(perColumn * 2);
 export const header = {
   title: "Kata Pelanggan Kami",
   subtitle:
-    "67 ulasan bintang 5 dari pelanggan di Google Maps, dikerjakan transparan di depan Anda.",
+    "70+ ulasan bintang 5 dari pelanggan di Google Maps, dikerjakan transparan di depan Anda.",
 } as const;
 
 export const googleReviewCard = {
   badge: "Ulasan Terverifikasi Google",
   rating: "5,0",
-  ratingText: "Berdasarkan 67 ulasan di Google Maps",
+  ratingText: "Berdasarkan 70+ ulasan di Google Maps",
   copywriting: {
     prefix: "",
-    highlight1: "67 pelanggan",
+    highlight1: "70+ pelanggan",
     middle:
       " telah membagikan pengalaman nyata mereka bersama kami. Baca ulasan selengkapnya atau bagikan cerita Anda langsung di ",
     highlight2: "Google Maps",
