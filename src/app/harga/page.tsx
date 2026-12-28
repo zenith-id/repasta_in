@@ -2,9 +2,14 @@
 import Link from "next/link";
 import { ArrowLeft, Check } from "lucide-react";
 import { pricingPlans } from "@/constants/sections/pricing";
-import { laptopServices, paketLaptopServices, pcServices } from "@/constants/sections/services";
+import {
+  laptopServices,
+  pcServices,
+  specialRequestServices,
+} from "@/constants/sections/services";
 import { WaCta } from "@/components/seo/wa-cta";
 import { getAppUrl } from "@/constants/seo";
+import { splitPrice } from "@/lib/format-price";
 const siteUrl = getAppUrl();
 
 export function generateMetadata(): Metadata {
@@ -18,8 +23,8 @@ export function generateMetadata(): Metadata {
 const allPrices = [
 
   ...laptopServices.map((s) => ({ name: s.name, price: s.price, desc: s.desc })),
-  ...paketLaptopServices.map((s) => ({ name: s.name, price: s.price, desc: s.desc })),
   ...pcServices.map((s) => ({ name: s.name, price: s.price, desc: s.desc })),
+  ...specialRequestServices.map((s) => ({ name: s.name, price: s.price, desc: s.desc })),
 ];
 
 
@@ -88,18 +93,35 @@ export default function HargaPage() {
         <section className="mb-14">
           <h2 className="text-2xl font-bold font-poppins text-foreground mb-5">Semua layanan</h2>
           <div className="space-y-3">
-            {allPrices.map((p) => (
-              <div
-                key={p.name}
-                className="flex items-start justify-between gap-4 p-4 rounded-xl bg-card border border-border"
-              >
-                <div>
-                  <p className="font-bold text-foreground text-sm font-poppins">{p.name}</p>
-                  <p className="text-xs text-muted-foreground mt-0.5">{p.desc}</p>
+            {allPrices.map((p) => {
+              const { label, amount } = splitPrice(p.price);
+              const isContactPrice = amount === "Hubungi Kami";
+              return (
+                <div
+                  key={p.name}
+                  className="flex items-start justify-between gap-4 p-4 rounded-xl bg-card border border-border"
+                >
+                  <div className="min-w-0">
+                    <p className="font-bold text-foreground text-sm font-poppins">{p.name}</p>
+                    <p className="text-xs text-muted-foreground mt-0.5">{p.desc}</p>
+                  </div>
+                  <div className="shrink-0 text-right">
+                    {label && (
+                      <span className="block text-[11px] leading-tight text-muted-foreground">
+                        {label}
+                      </span>
+                    )}
+                    <span
+                      className={`font-bold font-poppins whitespace-nowrap ${
+                        label ? "text-lg" : "text-sm"
+                      } ${isContactPrice ? "text-foreground/80" : "text-primary"}`}
+                    >
+                      {amount}
+                    </span>
+                  </div>
                 </div>
-                <span className="shrink-0 font-bold text-sm text-primary font-poppins">{p.price}</span>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </section>
         <div className="text-center p-10 rounded-2xl bg-foreground dark:bg-card">

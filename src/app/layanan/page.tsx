@@ -12,6 +12,8 @@ import {
 import { LAYANAN_CONTENT } from "@/constants/sections/layanan";
 import { WHATSAPP_LINK } from "@/constants/contact";
 import { getAppUrl } from "@/constants/seo";
+import { ServiceCTA } from "@/components/common/services";
+import { splitPrice } from "@/lib/format-price";
 
 const siteUrl = getAppUrl();
 
@@ -24,16 +26,16 @@ export function generateMetadata(): Metadata {
   };
 }
 
-const { laptopServices, paketLaptopServices, pcServices, guarantees, notes, addons } = LAYANAN_CONTENT;
+const { laptopServices, pcServices, guarantees, notes, addons } = LAYANAN_CONTENT;
 
 function ServiceCard({
   svc,
 }: {
-  svc:
-    | (typeof laptopServices)[number]
-    | (typeof paketLaptopServices)[number]
-    | (typeof pcServices)[number];
+  svc: (typeof laptopServices)[number] | (typeof pcServices)[number];
 }) {
+  const { label, amount } = splitPrice(svc.price);
+  const isContactPrice = amount === "Hubungi Kami";
+
   return (
     <div className="relative flex flex-col p-6 rounded-2xl border border-border bg-card hover:border-primary/30 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300">
       {svc.badge && (
@@ -44,11 +46,20 @@ function ServiceCard({
       )}
       <div className="flex items-start justify-between gap-3 mb-3">
         <h3 className="font-bold text-foreground font-poppins">{svc.name}</h3>
-        <span
-          className={`flex-shrink-0 font-bold font-poppins text-sm ${svc.price === "Hubungi Kami" ? "text-foreground/80" : "text-primary"}`}
-        >
-          {svc.price}
-        </span>
+        <div className="shrink-0 text-right">
+          {label && (
+            <span className="block text-[11px] leading-tight text-muted-foreground">
+              {label}
+            </span>
+          )}
+          <span
+            className={`font-bold font-poppins whitespace-nowrap ${
+              label ? "text-xl" : "text-sm"
+            } ${isContactPrice ? "text-foreground/80" : "text-primary"}`}
+          >
+            {amount}
+          </span>
+        </div>
       </div>
       {svc.material !== "—" && (
         <p className="text-[11px] text-primary font-semibold bg-primary/8 px-2.5 py-1 rounded-lg inline-block mb-3 w-fit">
@@ -186,28 +197,6 @@ export default function LayananPage() {
           </div>
         )}
 
-        {/* Paket Laptop section */}
-        <div className="mb-16">
-          <div className="flex items-center gap-3 mb-8">
-            <div className="w-10 h-10 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center">
-              <Wrench size={18} className="text-primary" />
-            </div>
-            <div>
-              <h2 className="text-2xl font-bold font-poppins text-foreground">
-                Paket Laptop
-              </h2>
-              <p className="text-sm text-muted-foreground">
-                Paket pembersihan mendalam (deep clean) beserta penggantian thermal paste
-              </p>
-            </div>
-          </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {paketLaptopServices.map((svc) => (
-              <ServiceCard key={svc.name} svc={svc} />
-            ))}
-          </div>
-        </div>
-
         {/* PC section */}
         <div className="mb-16">
           <div className="flex items-center gap-3 mb-8">
@@ -248,25 +237,8 @@ export default function LayananPage() {
           </ul>
         </div>
 
-        {/* CTA */}
-        <div className="text-center p-10 rounded-2xl bg-foreground dark:bg-card">
-          <h2 className="text-2xl sm:text-3xl font-bold font-poppins text-background dark:text-foreground mb-3">
-            Tidak yakin butuh layanan apa?
-          </h2>
-          <p className="text-background/70 dark:text-muted-foreground mb-7 max-w-sm mx-auto">
-            Ceritakan masalahnya — kami bantu diagnosa dan rekomendasikan solusi
-            terbaik. Gratis.
-          </p>
-          <a
-            href={WHATSAPP_LINK("Halo Repastain! Saya ingin konsultasi masalah laptop saya.")}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 px-8 py-4 bg-background dark:bg-primary text-foreground dark:text-primary-foreground font-semibold rounded-xl hover:opacity-90 hover:-translate-y-0.5 transition-all shadow-lg"
-          >
-            <MessageCircle size={20} />
-            Chat via WhatsApp — Gratis
-          </a>
-        </div>
+        {/* Kebutuhan khusus dan diagnosa gratis */}
+        <ServiceCTA />
       </div>
     </main>
   );
