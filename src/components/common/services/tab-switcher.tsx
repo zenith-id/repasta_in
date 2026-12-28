@@ -2,7 +2,7 @@
 
 import type { LucideIcon } from "lucide-react";
 
-export type TabId = "all" | "laptop" | "paket_laptop" | "pc";
+export type TabId = "all" | "laptop" | "pc";
 
 interface TabItem {
   id: TabId;
@@ -19,18 +19,20 @@ interface TabSwitcherProps {
 export function TabSwitcher({ tabs, active, onChange }: TabSwitcherProps) {
   return (
     <div className="flex justify-center mb-8">
-      <div className="inline-flex p-1 rounded-2xl bg-card border border-border gap-1 overflow-x-auto flex-nowrap scrollbar-none max-w-full">
+      <div className="grid w-full grid-cols-3 gap-1 rounded-2xl border border-border bg-card p-1 sm:inline-flex sm:w-auto">
         {tabs.map(({ id, label, icon: Icon }) => (
           <button
             key={id}
+            type="button"
             onClick={() => onChange(id)}
-            className={`inline-flex items-center gap-2 px-4 sm:px-6 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200 whitespace-nowrap ${
+            aria-pressed={active === id}
+            className={`inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl px-2 text-xs font-semibold whitespace-nowrap transition-colors duration-200 sm:gap-2 sm:px-6 sm:text-sm ${
               active === id
                 ? "bg-primary text-primary-foreground shadow-md shadow-primary/20"
-                : "text-foreground/80 hover:text-foreground hover:bg-background/60"
+                : "text-foreground/80 hover:bg-background/60 hover:text-foreground"
             }`}
           >
-            <Icon size={15} />
+            <Icon size={15} className="hidden shrink-0 sm:block" />
             {label}
           </button>
         ))}

@@ -11,20 +11,23 @@ import {
 import {
   laptopServices,
   laptopAddons,
-  paketLaptopServices,
   pcServices,
   allServices,
   servicesHeader,
   tabsData,
 } from "@/constants/sections/services";
 
-const serviceMap: Record<
-  TabId,
-  readonly { name: string; desc: string; price: string; popular: boolean; category?: string }[]
-> = {
+interface ServiceItem {
+  name: string;
+  desc: string;
+  price: string;
+  popular: boolean;
+  category?: string;
+}
+
+const serviceMap: Record<TabId, readonly ServiceItem[]> = {
   all: allServices,
   laptop: laptopServices,
-  paket_laptop: paketLaptopServices,
   pc: pcServices,
 };
 
@@ -50,7 +53,11 @@ export function Services() {
         <TabSwitcher tabs={tabsData} active={active} onChange={setActive} />
 
         {/* Service List */}
-        <ServiceList activeKey={active} services={serviceMap[active]} />
+        <ServiceList
+          activeKey={active}
+          services={serviceMap[active]}
+          layout={active === "all" ? "grid" : "vertical"}
+        />
 
         {/* Addons (laptop only) */}
         {active === "laptop" && laptopAddons.length > 0 && (
