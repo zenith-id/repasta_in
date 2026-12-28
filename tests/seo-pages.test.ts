@@ -37,21 +37,25 @@ for (const p of SERVICE_PAGES) {
 
 const repaste = SERVICE_PAGES.find((p) => p.slug === "repaste-laptop")!;
 assert(repaste.sections.some((s) => s.body.includes("Rp 120.000")), "repaste-laptop harus sebut Rp 120.000");
-assert(repaste.sections.some((s) => s.body.includes("Rp 170.000")), "repaste-laptop harus sebut Rp 170.000");
-assert(repaste.sections.some((s) => s.body.includes("Rp 200.000")), "repaste-laptop harus sebut Rp 200.000");
+assert(repaste.sections.some((s) => s.body.includes("Rp 220.000")), "repaste-laptop harus sebut Rp 220.000");
+assert(repaste.sections.some((s) => s.body.includes("Rp 350.000")), "repaste-laptop harus sebut Rp 350.000");
 const dc = SERVICE_PAGES.find((p) => p.slug === "deep-cleaning-laptop")!;
 assert(dc.sections.some((s) => s.body.includes("Rp 200.000")), "deep-cleaning harus sebut Rp 200.000");
-assert(dc.sections.some((s) => s.body.includes("Rp 250.000")), "deep-cleaning harus sebut Rp 250.000");
+assert(dc.sections.some((s) => s.body.includes("Rp 350.000")), "deep-cleaning harus sebut Rp 350.000");
 const rp = SERVICE_PAGES.find((p) => p.slug === "repaste-pc")!;
 assert(rp.sections.some((s) => s.body.includes("Rp 220.000")), "repaste-pc harus sebut Rp 220.000");
 const sp = SERVICE_PAGES.find((p) => p.slug === "servis-pc")!;
 assert(sp.sections.some((s) => s.body.includes("Rp 75.000")), "servis-pc harus sebut Rp 75.000");
 assert(sp.sections.some((s) => s.body.includes("Rp 150.000")), "servis-pc harus sebut Rp 150.000");
 
-for (const n of ["Repaste Premium", "Repaste Phase change", "Repaste Liquid Metal"]) {
+for (const n of ["Repaste Premium", "Deepclean Phase Change", "Deepclean Liquid Metal"]) {
   assert(laptopServices.some((s) => s.name === n), `sumber services.ts harus punya ${n}`);
   assert(repaste.sections.some((s) => s.body.includes(n)), `repaste-laptop harus sebut ${n}`);
 }
+assert(laptopServices.length === 5, "laptopServices harus 5 item setelah paket digabung");
+assert(!laptopServices.some((s) => (s.name as string) === "Repaste Phase change"), "Repaste Phase change tidak boleh ada di laptopServices");
+assert(!laptopServices.some((s) => (s.name as string) === "Repaste Liquid Metal"), "Repaste Liquid Metal tidak boleh ada di laptopServices");
+assert(!laptopServices.some((s) => (s.name as string) === "Special req"), "Special Request tidak boleh ada di laptopServices");
 
 import { pricingPlans } from "../src/constants/sections/pricing";
 import { pcServices } from "../src/constants/sections/services";
