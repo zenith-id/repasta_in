@@ -28,6 +28,10 @@ const HowItWorks = dynamic(
   () => import("@/components/sections/how-it-works").then((m) => m.HowItWorks),
   { loading: () => <SectionSkeleton height={800} /> }
 );
+const Sop = dynamic(
+  () => import("@/components/sections/sop").then((m) => m.Sop),
+  { loading: () => <SectionSkeleton height={800} /> }
+);
 const Gallery = dynamic(
   () => import("@/components/sections/gallery").then((m) => m.Gallery),
   { loading: () => <SectionSkeleton height={900} /> }
@@ -55,6 +59,7 @@ export default function Home() {
         <ProblemAwareness />
         <Services />
         <Features />
+        <Sop />
         <HowItWorks />
         <Gallery />
         <Testimonials />
