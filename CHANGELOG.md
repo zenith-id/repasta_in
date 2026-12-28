@@ -2,6 +2,45 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.12.1](https://github.com/zenith-id/repasta_in/compare/v1.11.1...v1.12.1) (2026-12-28)
+
+
+### Features
+
+* **analytics:** whatsapp_click event di cara pesan, galeri, cta ([fd01ee0](https://github.com/zenith-id/repasta_in/commit/fd01ee086e0b8ed4863fec3215007904b6bed985))
+* **analytics:** whatsapp_click event di hero, float, services ([e29f7fa](https://github.com/zenith-id/repasta_in/commit/e29f7fa7694e667748689c87dd584b9d6a408185))
+* **blog:** 3 artikel edukasi + data module + test ([a26132e](https://github.com/zenith-id/repasta_in/commit/a26132e518fca917e17cccef2fe4cdcebcdd4575))
+* **blog:** blog index dan artikel page + sitemap ([f12c091](https://github.com/zenith-id/repasta_in/commit/f12c0910fae8328aceae643b826bd9fe3396a06e))
+* **content:** perbarui fitur, faq, dan seo layanan ([f97af60](https://github.com/zenith-id/repasta_in/commit/f97af60255497a5af30a3f392cc710757ef33e7c))
+* **content:** perbarui kontak, bukti sosial, dan metadata ([22eb7fe](https://github.com/zenith-id/repasta_in/commit/22eb7fe5598131d933801430155a54735caf9bc8))
+* **hero:** hapus badge pill dan tambah jarak atas ([411078d](https://github.com/zenith-id/repasta_in/commit/411078d313e06bc1266eebccde2d92dca7957126))
+* **layanan:** samakan katalog dan tampilan harga ([f3c7537](https://github.com/zenith-id/repasta_in/commit/f3c7537a9c3f9f36322ec77db05563ecb64bb508))
+* **nav:** blog link di navbar desktop dan mobile ([1dba2c0](https://github.com/zenith-id/repasta_in/commit/1dba2c0eaf8cdaf5010b0fa539d3909e336c8342))
+* SEO pages, blog, analytics, skeleton manual ([#44](https://github.com/zenith-id/repasta_in/issues/44)) ([31bcccc](https://github.com/zenith-id/repasta_in/commit/31bcccc7349bc9af119fdf5e30f0d89bf7c3cdc4))
+* **seo:** harga page + sitemap + test data guard ([01d2f0e](https://github.com/zenith-id/repasta_in/commit/01d2f0ee606dde4a80d0bacd4b21598d6200fb6f))
+* **seo:** repaste laptop, deep cleaning, repaste pc page ([d3fd665](https://github.com/zenith-id/repasta_in/commit/d3fd6658b90ae2ee5b3d63c16989f2bca45c5a7d))
+* **seo:** service page data 4 halaman + test ([744d11b](https://github.com/zenith-id/repasta_in/commit/744d11bc39896067caf557e6f697a653ed4dcce6))
+* **seo:** service page template, wa cta, analytics helper ([7d674a4](https://github.com/zenith-id/repasta_in/commit/7d674a4005b65f55684ab10cb7e9508292493cf2))
+* **seo:** servis pc page, layanan index, sitemap ([d9b522e](https://github.com/zenith-id/repasta_in/commit/d9b522ecf8e5202ab257323010da56ac8f90ede1))
+* **services:** perbarui katalog dan konten cta bantuan ([d743d30](https://github.com/zenith-id/repasta_in/commit/d743d309ff57b14478790a80952f27f5b38fa462))
+* **services:** refactor cta bantuan dan tab mobile ([b2b47a0](https://github.com/zenith-id/repasta_in/commit/b2b47a08e6a76ff0c9324770143d7481a96a6fac))
+* **services:** tambah format harga dan kartu layanan ([f3095e6](https://github.com/zenith-id/repasta_in/commit/f3095e6e83497b44f7a63365c93f22fd8613fde8))
+* **sop:** tambah sop pengecekan dan qc perangkat ([1fe1676](https://github.com/zenith-id/repasta_in/commit/1fe16767ecc829733e929b41ef248648e457ff99))
+* **testimonials:** sinkron ulasan dan avatar gmaps ([1e277b1](https://github.com/zenith-id/repasta_in/commit/1e277b1ab528f783ddf6c805a2f8eb37ee3f1d54))
+
+
+### Bug Fixes
+
+* **content:** jarak ongkir 13 km pertama ([a48f431](https://github.com/zenith-id/repasta_in/commit/a48f431ccc91330de044da7ca8a085ad3f34888b))
+* **gallery:** clip-path mask di image comparison slider ([39b77c6](https://github.com/zenith-id/repasta_in/commit/39b77c66c8bac74ceed789066f8a6f6728add266))
+* **seo:** brand entity repasta.in in title llms.txt ([7ba4740](https://github.com/zenith-id/repasta_in/commit/7ba474054c980d62a167f866ab5ce6141c134c91))
+* **seo:** domain repastain.my.id di 3 page layanan ([dccf098](https://github.com/zenith-id/repasta_in/commit/dccf09848b7eac661a9b74a0829b9ae7fb7f65e0))
+* **seo:** domain repastain.my.id di servis pc + template ([ed03fd9](https://github.com/zenith-id/repasta_in/commit/ed03fd91f766538f5be11788f8d96f8a096422f4))
+* **seo:** hero h1 keyword and schema sames ([7d4d182](https://github.com/zenith-id/repasta_in/commit/7d4d182819e24b469a953d08a1728f8587268d2b))
+* **seo:** hero h1 repaste keyword not brand ([31e1611](https://github.com/zenith-id/repasta_in/commit/31e16118900168e1cb1e6edc461c84c2621897be))
+* **seo:** hero prefix ([1c8acdc](https://github.com/zenith-id/repasta_in/commit/1c8acdc02e60d5b766875ce5be09483ee16210c2))
+* **ui:** hero secondary cta pakai link next ([36ed46c](https://github.com/zenith-id/repasta_in/commit/36ed46cb8e87b8e9e0706e7bbccb17c014ec9a58))
+
 ## [1.12.0](https://github.com/zenith-id/repasta_in/compare/v1.11.1...v1.12.0) (2026-11-25)
 
 ### Features
