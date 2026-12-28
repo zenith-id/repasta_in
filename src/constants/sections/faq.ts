@@ -12,7 +12,7 @@ export const faqs = [
     a: "Bisa. Teknisi kami datang ke rumah, kost, kampus, atau kantor di area Bandung. Wilayah Bandung Raya kami layani semua. Chat kami buat jadwalkan kunjungan.",
   },
   {
-    q: "Apa bedanya Repaste Premium, Phase Change, dan Liquid Metal?",
+    q: "Apa beda material repaste yang tersedia?",
     a: 'Premium (CryoFuze 5/Arctic MX-6, 12,5 W/mK), suhu turun 10–15°C, cocok buat pemakaian harian. Phase Change (PTM 7950, 8,5 W/mK), suhu turun 12–18°C, awet 2+ tahun nggak perlu ganti. Liquid Metal (128 W/mK), suhu turun 15–20°C, paling cocok buat gaming dan editing berat. Pasta yang sudah kering bisa bikin suhu naik sampai 20°C, kata teknisi Repastain.',
   },
   {
@@ -29,7 +29,7 @@ export const faqs = [
   },
   {
     q: "Berapa biaya servis laptop di Bandung?",
-    a: "Servis laptop di Bandung mulai Rp 50.000 (repaste VRAM/VRM) sampai Rp 300.000+ (paket premium). Di Repastain harga sudah jelas di awal, nggak ada biaya tersembunyi. Bayar setelah pekerjaan beres.",
+    a: "Servis laptop di Bandung mulai Rp 50.000 (repaste VRAM/VRM) sampai Rp 350.000+ (paket premium). Di Repastain harga sudah jelas di awal, nggak ada biaya tersembunyi. Bayar setelah pekerjaan beres.",
   },
   {
     q: "Kapan harus repaste laptop?",

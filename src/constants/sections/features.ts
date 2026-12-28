@@ -1,13 +1,12 @@
 import { Eye, Zap, Shield, Users } from "lucide-react";
+import { TestimonialData } from "./testimonials-data-const";
 
 /* ── Avatars ──────────────────────────────────────────────── */
 
-export const avatars = [
-  "/assets/avatars/person_1.avif",
-  "/assets/avatars/person_2.avif",
-  "/assets/avatars/person_3.avif",
-  "/assets/avatars/person_5.avif",
-];
+export const avatars = TestimonialData.slice(0, 4).map((t) => ({
+  src: t.image,
+  name: t.name,
+}));
 
 /* ── Honesty Card ─────────────────────────────────────────── */
 
@@ -54,7 +53,7 @@ export const qualityCard = {
 export const socialProofCard = {
   icon: Users,
   tag: "Dipercaya",
-  title: "500+ Pelanggan Puas di Bandung",
+  title: "200+ Pelanggan Puas di Bandung",
   quote:
     "Laptop gaming saya overheat parah, sehari langsung beres dan adem lagi. Prosesnya ditunjukin di depan saya.",
   successRate: 98,

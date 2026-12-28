@@ -17,7 +17,7 @@ export const SERVICE_PAGES: ServicePageData[] = [
     h1: "Jasa Repaste Laptop di Bandung",
     title: "Jasa Repaste Laptop Bandung dari Rp 120.000 | Repastain",
     description:
-      "Laptop cepat panas atau lemot? Jasa repaste laptop di Bandung dari Rp 120.000, pilihan CryoFuze 5, PTM 7950, dan liquid metal. Garansi 7 hari.",
+      "Laptop panas atau lemot? Jasa repaste laptop di Bandung dari Rp 120.000, pilihan CryoFuze 5, Deepclean Phase Change, dan Deepclean Liquid Metal. Garansi 7 hari.",
     intro:
       "Repaste adalah penggantian pasta termal pada prosesor dan heatsink. Dikerjakan di depan Anda, biasanya selesai 1 sampai 2 jam, dengan garansi 7 hari untuk pekerjaan kami.",
     sections: [
@@ -29,7 +29,7 @@ export const SERVICE_PAGES: ServicePageData[] = [
       {
         h2: "Pilihan material repaste",
         body:
-          "Repaste Premium Rp 120.000 pakai CryoFuze 5 atau Arctic MX-6, cocok untuk pemakaian harian. Repaste Phase change Rp 170.000 pakai PTM 7950 atau ID-Cooling PTM2, lebih awet tanpa ganti tiap tahun. Repaste Liquid Metal Rp 200.000 pakai Conductonaut atau Thermal Grizzly 128 W/mK, untuk gaming dan editing berat. Semua pilihan termasuk buka dan bersih heatsink, pasang material baru, cek suhu setelah pasang, dan garansi 7 hari.",
+          "Repaste Premium Rp 120.000 pakai CryoFuze 5 atau Arctic MX-6, cocok untuk pemakaian harian. Untuk phase change dan liquid metal tersedia lewat paket Deepclean: Deepclean Phase Change Rp 220.000 pakai PTM 7950 atau Heilos v2 by THERMALRIGHT, dan Deepclean Liquid Metal Rp 350.000 pakai Conductonaut atau Thermal Grizzly 128 W/mK untuk gaming dan editing berat. Semua pilihan termasuk buka dan bersih heatsink, pasang material baru, cek suhu setelah pasang, dan garansi 7 hari.",
       },
       {
         h2: "Proses pengerjaan",
@@ -75,7 +75,7 @@ export const SERVICE_PAGES: ServicePageData[] = [
       {
         h2: "Paket deep cleaning",
         body:
-          "Deepclean Premium Rp 200.000: bersih fan, heatsink, body dalam, plus repaste CryoFuze 5 atau Arctic MX-6, dan bersih keyboard, layar, palmrest. Deepclean Phase Change Rp 220.000 sama seperti Premium tapi pakai PTM 7950 yang lebih awet. Deepclean Liquid Metal Rp 250.000 untuk suhu paling dingin. Semua paket termasuk cek suhu dan benchmark, garansi 7 hari.",
+          "Deepclean Premium Rp 200.000: bersih fan, heatsink, body dalam, plus repaste CryoFuze 5 atau Arctic MX-6, dan bersih keyboard, layar, palmrest. Deepclean Phase Change Rp 220.000 sama seperti Premium tapi pakai PTM 7950 yang lebih awet. Deepclean Liquid Metal Rp 350.000 untuk suhu paling dingin. Semua paket termasuk cek suhu dan benchmark, garansi 7 hari.",
       },
       {
         h2: "Proses pengerjaan",
