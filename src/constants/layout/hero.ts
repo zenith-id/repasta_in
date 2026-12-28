@@ -24,7 +24,6 @@ export const heroContent = {
       href: "/layanan",
     },
   },
-  highlightPills: ["Diagnosa Gratis", "Garansi 7 Hari", "Home visit"] as const,
 };
 
 /* ── Stats ────────────────────────────────────────────────── */

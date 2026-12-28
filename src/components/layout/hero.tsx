@@ -6,12 +6,11 @@ import Link from "next/link";
 import { useWaveCanvas } from "@/hooks/use-wave-canvas";
 import { StatItem } from "@/components/shared";
 import { heroContent, statsData } from "@/constants/layout/hero";
-import { HeroStatusBadge } from "@/components/common/hero/hero-status-badge";
 import { trackWhatsAppClick } from "@/lib/analytics";
 
 export function Hero() {
   const canvasRef = useWaveCanvas();
-  const { headline, subtext, cta, highlightPills } = heroContent;
+  const { headline, subtext, cta } = heroContent;
 
   return (
     <section
@@ -24,13 +23,8 @@ export function Hero() {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[600px] bg-primary/20 blur-[140px] rounded-full opacity-30 animate-pulse-glow z-0 pointer-events-none" />
 
       {/* Content */}
-      <div className="container-section relative z-10 py-20">
+      <div className="container-section relative z-10 pt-28 pb-20 sm:pt-32">
         <div className="mx-auto max-w-4xl text-center">
-          {/* Status Badge */}
-          <div className="flex justify-center">
-            <HeroStatusBadge kicker={highlightPills.join(" • ")} />
-          </div>
-
           {/* Headline — plain h1, no motion variants (SSR must be visible for SEO) */}
           <h1
             className="mb-6 font-extrabold tracking-tight text-foreground font-poppins"
